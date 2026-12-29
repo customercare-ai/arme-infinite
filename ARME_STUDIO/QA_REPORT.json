@@ -1,0 +1,19 @@
+{
+  "package": "ARME AI CREATOR STUDIO — SUPREMO INFINITE · FINAL COPY FEEDBACK PATCH",
+  "revision": "2026-12-29 · visible copy confirmation toast and manual copy failure feedback",
+  "executed_checks": {
+    "ZIP_source_archive_retained": true,
+    "HTML_present": true,
+    "inline_JavaScript_syntax": "PASS",
+    "core_JSON_parse": "PASS",
+    "duplicate_HTML_ids": "PASS",
+    "visible_success_toast": "PASS",
+    "toast_auto_dismiss_after_3_2_seconds": "PASS",
+    "clipboard_API_path_in_code": "PASS",
+    "execCommand_compatibility_fallback_in_code": "PASS",
+    "manual_copy_panel_and_select_all": "PASS",
+    "failure_state_toast": "PASS"
+  },
+  "static_acceptance": "100/100 for checks listed above",
+  "end_to_end_status": "NOT CERTIFIED: live desktop/mobile browser and physical clipboard tests were not executed in this environment; actual image/video generation and lip-sync remain external runtime checks."
+}

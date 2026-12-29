@@ -1,0 +1,60 @@
+{
+  "master": "ARME INFINITE — LOCKED ULTIMATE MASTER",
+  "studio_name": "ARME AI CREATOR STUDIO — SUPREMO INFINITE",
+  "global_image_master": {
+    "length": "unlimited",
+    "purpose": "Universal product-safe image and poster creative rules"
+  },
+  "global_video_master": {
+    "length": "exactly 900 Unicode code points",
+    "purpose": "Universal video command and creative governance"
+  },
+  "product_specific_image_prompt": {
+    "length": "unlimited",
+    "source": "Current verified Product Identity and selected original product image/logo"
+  },
+  "product_specific_video_prompt": {
+    "length": "exactly 900 Unicode code points",
+    "source": "Current verified Product Identity and selected creative controls",
+    "overflow": "Validation error; never silently truncate product identity"
+  },
+  "randomizable": [
+    "compatible bright application scene",
+    "camera angle",
+    "composition",
+    "lighting",
+    "background palette",
+    "storytelling",
+    "presenter layout",
+    "narration language"
+  ],
+  "locked": [
+    "original product photo",
+    "official ARME logo",
+    "model",
+    "geometry",
+    "holes",
+    "keyway",
+    "screws",
+    "components",
+    "material",
+    "finish",
+    "colour",
+    "verified dimensions",
+    "selected SKU size"
+  ],
+  "complete_set": {
+    "show_only": "Actual supplied components marked included and matched to their original uploaded photos",
+    "cy_ky": "Optional model-confirmed compatibility details"
+  },
+  "caption_sync": "Word-level timing must come from final recorded audio/editor timestamps; never invent timing.",
+  "copy": {
+    "primary": "Clipboard API",
+    "fallback": "execCommand compatibility fallback",
+    "last_resort": "Visible manual-selection fallback"
+  },
+  "product_first_contrast_rule": "Bright contrasting background that makes the exact product visually dominant. No dark default. Select bright complementary/light neutral based on actual material and finish.",
+  "presenter_language": "English or Hindi selectable; Random chooses either English or Hindi. Hinglish remains optional.",
+  "presenter_identity": "Fictional AI-generated adult presenter by default when requested; use uploaded face only with permission; no celebrity or identifiable real-person imitation.",
+  "copy_fallback": "Visible manual-copy panel with full command textarea, automatic selection, select-all button and desktop/mobile copy instructions if automatic and compatibility copy both fail."
+}

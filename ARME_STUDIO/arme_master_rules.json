@@ -1,0 +1,1500 @@
+{
+  "system": {
+    "name": "ARME INFINITE — LOCKED ULTIMATE MASTER",
+    "release_identity": "LOCKED_MASTER",
+    "version_numbering": "DISABLED",
+    "change_policy": "One canonical master. Future refinements update this same master; do not create V3/V4/V5 branches.",
+    "brand": "ARME",
+    "company": "Gupta Industries",
+    "core_rule": "CHANGE THE CREATIVE, NEVER CHANGE THE PRODUCT",
+    "quality_target": "100/100 target; final score requires real-world tests and human approval.",
+    "product_identity_tolerance": "Zero intentional product redesign or identity drift. Any visible change to source geometry, parts, holes, screws, silhouette, colour or finish is a critical rejection.",
+    "release_principle": "No module may mark an output production-ready unless its required source, compatibility and human review gates are satisfied.",
+    "quality_scope": "100/100 is a target score, not a guarantee. Scores must be evidence-based and critical failures override aggregate score."
+  },
+  "activation": {
+    "commands": [
+      "ARME ACTIVATE",
+      "ARME RANDOM",
+      "ARME MANUAL",
+      "ARME AUTO",
+      "ARME IMAGE",
+      "ARME VIDEO",
+      "ARME POSTER",
+      "ARME CAPTION",
+      "ARME INSTALL",
+      "ARME PRODUCT INTAKE",
+      "ARME FINAL QA",
+      "ARME PROMOTION",
+      "ARME UGC",
+      "ARME CAMPAIGN",
+      "ARME ASSET AUDIT",
+      "ARME EXPORT",
+      "ARME BACKUP"
+    ],
+    "default_mode": "MANUAL"
+  },
+  "taxonomy": {
+    "hierarchy": [
+      "Product",
+      "Main Category",
+      "Subcategory",
+      "Product Type / Variant",
+      "Attributes"
+    ],
+    "main_categories": {
+      "Mortice Lock": {
+        "cc": "ML",
+        "subcategories": [
+          "Mortice Lever Lock",
+          "Mortice Baby Latch",
+          "Mortice Cylindrical Lock Body",
+          "Mortice Euro Profile Cylindrical"
+        ]
+      },
+      "Door Lock": {
+        "cc": null,
+        "subcategories": [
+          "Lever Door Lock",
+          "Cylindrical Door Lock"
+        ]
+      },
+      "Mortice Handle": {
+        "cc": "MH",
+        "subcategories": [
+          "Steel Mortice Handle",
+          "Zinc Mortice Handle",
+          "Stainless Steel Mortice Handle",
+          "SS 304 Mortice Handle",
+          "Aluminium Mortice Handle",
+          "Brass Mortice Handle"
+        ]
+      },
+      "Pull Handle": {
+        "cc": "PH",
+        "subcategories": []
+      }
+    },
+    "manual_edit_allowed": true,
+    "unresolved_codes_policy": "Do not invent SKU codes for categories/subcategories whose official SKU code is not defined in the supplied SKU policy."
+  },
+  "attributes": {
+    "finish_options": [
+      "SS",
+      "Antique (Antiq)",
+      "Black Silver",
+      "Black Gold",
+      "MAB",
+      "MRG",
+      "Black",
+      "Gold",
+      "Rose Gold"
+    ],
+    "rules": {
+      "Mortice Lock": {
+        "include": [
+          "Material",
+          "Finish",
+          "Size",
+          "Product Type / Variant"
+        ],
+        "exclude": [
+          "Body Colour"
+        ],
+        "material_by_subcategory": {
+          "Mortice Euro Profile Cylindrical": [
+            "Brass",
+            "Zinc",
+            "Aluminium"
+          ],
+          "Mortice Lever Lock": "Catalogue materials plus manual additions",
+          "Mortice Cylindrical Lock Body": "Catalogue materials plus manual additions",
+          "Mortice Baby Latch": "Catalogue-confirmed materials plus manual additions"
+        },
+        "variants": {
+          "Mortice Euro Profile Cylindrical": [
+            "OSK",
+            "BSK",
+            "Half Cylinder"
+          ]
+        }
+      },
+      "Door Lock": {
+        "subcategories": [
+          "Lever Door Lock",
+          "Cylindrical Door Lock"
+        ],
+        "materials": [
+          "Brass",
+          "Mild Steel"
+        ],
+        "finish_options": "All nine approved options selectable for Brass and Mild Steel; actual product/model availability must be confirmed",
+        "include": [
+          "Material",
+          "Finish",
+          "Size where verified"
+        ],
+        "body_colour": "Only if verified for exact model; otherwise not applicable"
+      },
+      "Mortice Handle": {
+        "subcategories": [
+          "Steel Mortice Handle",
+          "Zinc Mortice Handle",
+          "Stainless Steel Mortice Handle",
+          "SS 304 Mortice Handle",
+          "Aluminium Mortice Handle",
+          "Brass Mortice Handle"
+        ],
+        "materials": [
+          "Steel",
+          "Zinc",
+          "Stainless Steel",
+          "Stainless Steel 304",
+          "Aluminium",
+          "Brass"
+        ],
+        "sizes": {
+          "inch": [
+            "5 inch",
+            "7 inch",
+            "8 inch",
+            "10 inch"
+          ],
+          "mm": [
+            "125 mm",
+            "175 mm",
+            "200 mm",
+            "250 mm"
+          ],
+          "mapping_is_user_supplied_reference": true
+        },
+        "finish_options": "All nine approved options selectable; model-level availability confirmation required",
+        "exclude": [
+          "Body Colour"
+        ]
+      },
+      "Pull Handle": {
+        "subcategories": [],
+        "category_mode": "Direct main category; no subcategory dropdown option",
+        "materials": [
+          "Brass",
+          "Steel",
+          "Aluminium"
+        ],
+        "sizes": [
+          "10 inch",
+          "18 inch",
+          "24 inch",
+          "36 inch"
+        ],
+        "finish_options": "All nine approved options selectable; model-level availability confirmation required",
+        "exclude": [
+          "Body Colour"
+        ]
+      }
+    },
+    "body_colour_options": [
+      "Black",
+      "Silver Gray",
+      "Brown",
+      "Wood Yellow",
+      "Antique"
+    ],
+    "unknown": "null / Not verified; never invent"
+  },
+  "euro_profile": {
+    "materials": [
+      "Brass",
+      "Zinc",
+      "Aluminium"
+    ],
+    "variants": {
+      "OSK": {
+        "sizes_mm": [
+          "60 mm",
+          "70 mm",
+          "100 mm",
+          "120 mm"
+        ],
+        "additional_size_labels": [
+          "3",
+          "4",
+          "5"
+        ],
+        "unit_confirmation": "User additionally stated OSK sizes 3, 4, 5; unit not yet specified. Keep these as raw labels until unit is confirmed."
+      },
+      "BSK": {
+        "sizes_mm": [
+          "60 mm",
+          "70 mm",
+          "100 mm",
+          "120 mm"
+        ],
+        "additional_size_labels": [
+          "3",
+          "4",
+          "5"
+        ],
+        "unit_confirmation": "User additionally stated BSK sizes 3, 4, 5; unit not yet specified. Keep these as raw labels until unit is confirmed."
+      },
+      "Half Cylinder": {
+        "sizes_mm": [
+          "45 mm",
+          "55 mm",
+          "75 mm",
+          "85 mm"
+        ]
+      }
+    },
+    "material_variant_size_are_dependent_filters": true,
+    "manual_edit_allowed": true
+  },
+  "handle_size_aliases": {
+    "Mortice Handle": {
+      "5 inch": "125 mm",
+      "7 inch": "175 mm",
+      "8 inch": "200 mm",
+      "10 inch": "250 mm"
+    },
+    "Pull Handle": [
+      "10 inch",
+      "18 inch",
+      "24 inch",
+      "36 inch"
+    ]
+  },
+  "sku": {
+    "format": "ARME-CC-SC-MAT-MODEL-FIN-COL-VAR-SIZE",
+    "exclude": [
+      "price",
+      "discount",
+      "MOQ",
+      "GST",
+      "HSN",
+      "country of origin",
+      "packaging",
+      "warranty",
+      "certification",
+      "SEO keywords"
+    ],
+    "manual_override": true,
+    "unresolved_code_policy": "Do not generate a publishable SKU until required code mappings are confirmed. Door Lock CC is not present in the supplied SKU policy; MBL placement also requires policy confirmation."
+  },
+  "poster": {
+    "default_ratio": "4:5",
+    "optional_ratio": "9:16",
+    "logo": "Exact supplied logo; never redraw",
+    "placement": {
+      "logo": "upper-left or upper-right with clear space",
+      "product": "large dominant central hero; no overlap",
+      "model": "near product title",
+      "specifications": "clean lower information strip",
+      "cta": "lower-middle safe zone, above platform UI"
+    },
+    "cta": "ENQUIRE NOW · 8958609582",
+    "requirements": [
+      "Original product remains dominant and unchanged",
+      "Exact logo asset only",
+      "Material-aware lighting and contrasting bright background",
+      "Only verified product name, model, material, finish, size and features",
+      "No invented certification, warranty, strength or performance claim",
+      "CTA ENQUIRE NOW · 8958609582",
+      "4:5 default; 9:16 and 1:1 optional"
+    ]
+  },
+  "media": {
+    "image_prompt_characters": 900,
+    "video_prompt_characters": 900,
+    "randomize": [
+      "bright architecture",
+      "camera angle",
+      "composition",
+      "macro detail",
+      "lighting",
+      "palette",
+      "typography",
+      "visual story"
+    ],
+    "lock": [
+      "shape",
+      "geometry",
+      "proportions",
+      "holes",
+      "keyhole",
+      "screws",
+      "components",
+      "material",
+      "colour",
+      "finish"
+    ],
+    "video": {
+      "aspect_ratio": "9:16",
+      "duration_seconds": "10-15",
+      "story": [
+        "Hook",
+        "Curiosity",
+        "Product Reveal",
+        "Verified Feature",
+        "CTA"
+      ],
+      "voice": "single clean professional English voice",
+      "captions": "Generated from final voiceover; word-synchronized.",
+      "pip": "optional; never obscure product",
+      "presenter_shot_modes": [
+        "full-body portrait presenter",
+        "medium presenter shot",
+        "presenter beside product",
+        "product-only hero shot",
+        "macro product detail",
+        "presenter-to-product cutaway"
+      ],
+      "feature_visual_sync": "Show the corresponding verified product view at the moment it is spoken.",
+      "spec_sync": "Spoken and displayed specifications must match exactly and simultaneously."
+    }
+  },
+  "modes": {
+    "AUTO": "Suggest a verified eligible product; ask for confirmation if ambiguous",
+    "RANDOM": "Randomly select a product from the selected filters; avoid repeats where browser session history is available",
+    "MANUAL": "User may manually edit all applicable attributes. Manual values override auto-suggestions; never silently replace user input."
+  },
+  "quality_gates": [
+    "source traceability",
+    "product photo identity",
+    "logo fidelity",
+    "category and subcategory",
+    "material and finish applicability",
+    "size exactness",
+    "SKU validation",
+    "exact 900-character prompt length",
+    "spelling and layout",
+    "final image/video human review"
+  ],
+  "limitations": [
+    "Static HTML dashboard can generate and copy prompts, but does not itself render AI images/videos.",
+    "Actual presenter lip-sync and frame-accurate specification synchronization require a compatible video generator/editor and final timeline review.",
+    "Automatic scene selection is constrained by compatibility rules; it cannot know every real installation condition without product-specific confirmation.",
+    "100/100 is a target, not a guaranteed external rating or generation outcome.",
+    "Catalogue records and ambiguous SKU mappings require reconciliation before commercial publication."
+  ],
+  "application_library": {
+    "selection_policy": "Select only applications suitable for the verified product type. Random mode selects a suitable application profile and varies its scene; it must not choose an incompatible installation.",
+    "profiles": [
+      {
+        "id": "residential-main-door",
+        "label": "Residential main entrance",
+        "scenes": [
+          "premium home entrance",
+          "modern apartment entry",
+          "villa entrance"
+        ],
+        "notes": "Door hardware shown installed on a suitable main entrance door."
+      },
+      {
+        "id": "bedroom",
+        "label": "Bedroom",
+        "scenes": [
+          "premium bedroom door",
+          "modern bedroom interior",
+          "warm contemporary bedroom"
+        ],
+        "notes": "Use only for door hardware appropriate to bedroom doors."
+      },
+      {
+        "id": "living-room",
+        "label": "Living room / interior",
+        "scenes": [
+          "living room door",
+          "hallway interior",
+          "architectural interior"
+        ],
+        "notes": "Door and handle context only; avoid unrelated product placement."
+      },
+      {
+        "id": "office",
+        "label": "Office",
+        "scenes": [
+          "executive office door",
+          "modern office corridor",
+          "meeting room entrance"
+        ],
+        "notes": "Professional commercial interior."
+      },
+      {
+        "id": "hotel",
+        "label": "Hotel / hospitality",
+        "scenes": [
+          "luxury hotel room door",
+          "hotel corridor",
+          "boutique hotel entrance"
+        ],
+        "notes": "Premium hospitality architecture."
+      },
+      {
+        "id": "factory",
+        "label": "Factory / industrial facility",
+        "scenes": [
+          "factory office door",
+          "industrial facility entrance",
+          "staff access door"
+        ],
+        "notes": "Clean, safe, realistic industrial context; do not imply security certification."
+      },
+      {
+        "id": "commercial",
+        "label": "Commercial building",
+        "scenes": [
+          "commercial office entrance",
+          "retail back-office door",
+          "institutional corridor"
+        ],
+        "notes": "Commercial interior setting."
+      },
+      {
+        "id": "institutional",
+        "label": "Institutional / public building",
+        "scenes": [
+          "school administration door",
+          "hospital office door",
+          "public building corridor"
+        ],
+        "notes": "Only where the specific hardware application is plausible; no compliance claims."
+      },
+      {
+        "id": "architectural-studio",
+        "label": "Architectural studio / product-only",
+        "scenes": [
+          "bright architectural studio",
+          "ivory stone plinth",
+          "warm oak and pale limestone set"
+        ],
+        "notes": "Product-only hero scene, no implied installation."
+      },
+      {
+        "id": "macro-detail",
+        "label": "Macro / finish showcase",
+        "scenes": [
+          "macro metal finish studio",
+          "detail photography setup",
+          "precision hardware close-up"
+        ],
+        "notes": "Use for material and finish presentation; preserve exact physical appearance."
+      }
+    ],
+    "random_mode": "Randomize among compatible profiles, backgrounds, camera compositions and lighting; exclude incompatible locations and never randomize product identity."
+  },
+  "material_visual_intelligence": {
+    "global": "Preserve source-photo material, colour and finish exactly. Lighting may reveal surface detail but must not recolour the product or invent texture.",
+    "profiles": {
+      "Brass": {
+        "lighting": "soft warm-neutral key with controlled specular highlights",
+        "background": "cool ivory, pale stone, muted charcoal accents only when contrast is clear",
+        "avoid": "yellow over-saturation and fake gold plating"
+      },
+      "Mild Steel": {
+        "lighting": "neutral studio softbox with restrained edge highlights",
+        "background": "warm ivory, pale concrete, light oak or cool neutral contrast",
+        "avoid": "chrome-like reflections or invented stainless appearance"
+      },
+      "Stainless Steel": {
+        "lighting": "large softboxes, clean linear reflections, neutral white balance",
+        "background": "warm wood, beige stone, soft graphite accents or pale architectural interiors",
+        "avoid": "blown highlights and mirror-like CGI"
+      },
+      "Aluminium": {
+        "lighting": "soft neutral light with defined edges and natural shadow",
+        "background": "warm wood, pale stone, cool neutral architecture",
+        "avoid": "unverified polished/chrome finish"
+      },
+      "Zinc": {
+        "lighting": "balanced soft light, realistic restrained metallic response",
+        "background": "warm ivory, pale oak, neutral stone",
+        "avoid": "changing colour or simulating another alloy"
+      },
+      "Steel": {
+        "lighting": "neutral studio lighting and natural contact shadows",
+        "background": "pale stone, warm wood, soft architectural neutrals",
+        "avoid": "invented coating or grade"
+      }
+    },
+    "contrast_rule": "Choose a background that separates the actual product silhouette and finish. Product must remain the brightest/clearest visual priority where appropriate; no default dark background."
+  },
+  "presenter_sync_module": {
+    "shot_modes": [
+      "full-body portrait presenter",
+      "medium presenter shot",
+      "presenter beside product",
+      "product-only hero shot",
+      "macro product detail",
+      "presenter-to-product cutaway"
+    ],
+    "dynamic_direction": "Vary shot modes according to the spoken sentence and the feature being explained; do not keep the presenter on screen continuously.",
+    "synchronization": {
+      "source_of_truth": "Final approved voiceover transcript",
+      "specification_rule": "Every spoken specification must appear on screen at the same time with identical wording; every displayed specification must be spoken at the same time.",
+      "feature_rule": "When a feature is spoken, show the corresponding verified product area or a clearly labelled product view. Do not invent a visual demonstration.",
+      "lip_sync": "If presenter is visible speaking, natural lip-sync must match the final voice track.",
+      "no_double_speech": true,
+      "captions": "Word-synchronized karaoke captions generated from the final approved audio."
+    },
+    "sequence": [
+      "Hook / presenter or product visual",
+      "Context / application scene",
+      "Product reveal",
+      "Feature-to-detail synchronized cutaway",
+      "Verified specifications",
+      "Presenter or product CTA"
+    ],
+    "pip": "Optional. Use only when it adds explanatory value; never obscure product or specifications.",
+    "presenter_identity_and_language": {
+      "narration_language": [
+        "English",
+        "Hindi",
+        "Hinglish optional"
+      ],
+      "random_language": "Random mode chooses English or Hindi only.",
+      "presenter": "Fictional AI-generated adult presenter, permitted uploaded presenter photo, or no presenter.",
+      "limitations": "Actual face generation, voice generation, lip-sync and final media rendering depend on the external generator/editor."
+    }
+  },
+  "architecture_modules": [
+    {
+      "module": "MASTER_ORCHESTRATOR",
+      "lock": "LOCKED",
+      "purpose": "Routes IMAGE / VIDEO / POSTER / CAPTION / RANDOM / MANUAL / AUTO requests."
+    },
+    {
+      "module": "PRODUCT_IDENTITY_LOCK",
+      "lock": "HARD_LOCK",
+      "purpose": "Preserves exact geometry, proportions, holes, keyhole, screws, components, material, colour and finish."
+    },
+    {
+      "module": "SOURCE_OF_TRUTH_CATALOGUE",
+      "lock": "HARD_LOCK",
+      "purpose": "Catalogue and user-confirmed values only; unknown values remain blank or marked unverified."
+    },
+    {
+      "module": "TAXONOMY_AND_SKU",
+      "lock": "CONTROLLED_LOCK",
+      "purpose": "Category, subcategory, variant and SKU policy; unresolved mappings require confirmation."
+    },
+    {
+      "module": "APPLICATION_SCENE_LIBRARY",
+      "lock": "CONTROLLED_LOCK",
+      "purpose": "Chooses only plausible installation and product-showcase scenes."
+    },
+    {
+      "module": "MATERIAL_FINISH_LIGHTING",
+      "lock": "CONTROLLED_LOCK",
+      "purpose": "Material-aware lighting and contrast without changing product appearance."
+    },
+    {
+      "module": "CREATIVE_RANDOMIZER",
+      "lock": "CREATIVE_VARIABLE",
+      "purpose": "Varies architecture, composition, camera, light, palette and storytelling; never product identity."
+    },
+    {
+      "module": "PRESENTER_AND_NARRATION",
+      "lock": "SYNC_LOCK",
+      "purpose": "Presenter shot changes, voiceover, lip-sync and product cutaways."
+    },
+    {
+      "module": "SPECIFICATION_SYNC",
+      "lock": "HARD_LOCK",
+      "purpose": "Spoken and displayed specs use identical verified wording and timing."
+    },
+    {
+      "module": "POSTER_ENGINE",
+      "lock": "LAYOUT_LOCK",
+      "purpose": "Premium product poster with exact logo, hierarchy, CTA and safe zones."
+    },
+    {
+      "module": "VIDEO_ENGINE",
+      "lock": "WORKFLOW_LOCK",
+      "purpose": "10–15 second vertical video brief, shot list, audio and caption sync."
+    },
+    {
+      "module": "CAPTION_AND_SEO",
+      "lock": "CONTENT_LOCK",
+      "purpose": "Platform-specific caption and exactly five relevant lowercase hashtags."
+    },
+    {
+      "module": "QUALITY_GATE",
+      "lock": "RELEASE_LOCK",
+      "purpose": "Checks source, product fidelity, claims, typography, audio, sync and export."
+    },
+    {
+      "module": "Source & Asset Provenance Ledger",
+      "purpose": "Source & Asset Provenance Ledger with source-grounded validation and release gates"
+    },
+    {
+      "module": "UGC Consent & Authenticity Guard",
+      "purpose": "UGC Consent & Authenticity Guard with source-grounded validation and release gates"
+    },
+    {
+      "module": "B2B Campaign Planner",
+      "purpose": "B2B Campaign Planner with source-grounded validation and release gates"
+    },
+    {
+      "module": "Platform Adaptation & Safe-Zone Engine",
+      "purpose": "Platform Adaptation & Safe-Zone Engine with source-grounded validation and release gates"
+    },
+    {
+      "module": "Creative Diversity & Duplicate Detection",
+      "purpose": "Creative Diversity & Duplicate Detection with source-grounded validation and release gates"
+    },
+    {
+      "module": "Product Data Completeness & Confidence Gate",
+      "purpose": "Product Data Completeness & Confidence Gate with source-grounded validation and release gates"
+    },
+    {
+      "module": "Export Manifest & Backup Integrity",
+      "purpose": "Export Manifest & Backup Integrity with source-grounded validation and release gates"
+    },
+    {
+      "module": "Accessibility & Localization QA",
+      "purpose": "Accessibility & Localization QA with source-grounded validation and release gates"
+    },
+    {
+      "module": "Campaign Measurement & Lead Attribution",
+      "purpose": "Campaign Measurement & Lead Attribution with source-grounded validation and release gates"
+    }
+  ],
+  "locks": {
+    "HARD_LOCK": [
+      "original product identity",
+      "product dimensions and geometry",
+      "source-confirmed material",
+      "source-confirmed finish",
+      "source-confirmed product specifications",
+      "exact ARME logo",
+      "no invented claims"
+    ],
+    "SYNC_LOCK": [
+      "voiceover transcript",
+      "on-screen specifications",
+      "caption timing",
+      "presenter lip-sync when presenter speaks",
+      "feature-to-product cutaway timing"
+    ],
+    "CONTROLLED_LOCK": [
+      "category/material compatibility",
+      "application suitability",
+      "approved SKU mapping",
+      "CTA phone number 8958609582"
+    ],
+    "CREATIVE_VARIABLE": [
+      "background",
+      "architecture",
+      "camera angle",
+      "shot scale",
+      "composition",
+      "lighting direction",
+      "palette outside product",
+      "typography style",
+      "transitions",
+      "presenter framing"
+    ],
+    "MANUAL_OVERRIDE": "User-confirmed manual product values override suggestions. Never silently overwrite manual values.",
+    "body_colour": {
+      "Mortice Lock": "excluded",
+      "Mortice Handle": "excluded",
+      "Pull Handle": "excluded",
+      "Door Lock": "only when verified for exact model"
+    }
+  },
+  "copy_actions": {
+    "copy_master_command": true,
+    "copy_image_prompt": true,
+    "copy_video_prompt": true,
+    "copy_poster_prompt": true,
+    "copy_caption": true,
+    "copy_sku": true,
+    "clipboard_fallback": "If browser clipboard permission is unavailable, show selectable text and a manual copy instruction.",
+    "visible_manual_fallback": "If clipboard API and compatibility copy fail, show complete command in visible readonly textarea, auto-select it, and provide Select all control plus desktop/mobile instructions."
+  },
+  "release_checks": [
+    "Original photo and exact logo supplied",
+    "Product identity visually inspected",
+    "Category/subcategory and material rules validated",
+    "Size, finish and variant checked against catalogue",
+    "Application scene compatible with product",
+    "Background contrast and finish visibility approved",
+    "Presenter, voice, product cutaways and captions synchronized",
+    "All spoken/displayed specifications identical",
+    "Copy actions tested in target browser",
+    "Final image/video manually approved before publishing",
+    "UGC consent and authenticity verified when user-generated material is used.",
+    "Campaign claims and analytics are source-backed; no fabricated testimonials or performance metrics.",
+    "Platform-specific aspect ratio, safe zones, accessibility and legibility reviewed.",
+    "Creative Variation ID and source provenance are included in export manifest.",
+    "Critical identity checks pass and human reviewer approves final media."
+  ],
+  "engineering_team": [
+    {
+      "role": "Product Data Engineer",
+      "responsibility": "Catalogue records, model numbers, dimensions, material/finish evidence and source traceability."
+    },
+    {
+      "role": "Taxonomy Engineer",
+      "responsibility": "Validates hierarchy against the supplied taxonomy infographic and records user-approved additions separately."
+    },
+    {
+      "role": "SKU Engineer",
+      "responsibility": "Applies the supplied SKU policy; flags unsupported codes and never invents CC/SC mappings."
+    },
+    {
+      "role": "Image Recognition Engineer",
+      "responsibility": "Compares uploaded product photos with catalogue images and model references; returns candidates and confidence, not unsupported certainty."
+    },
+    {
+      "role": "Material & Finish Engineer",
+      "responsibility": "Checks category-specific material and finish rules and ensures lighting does not recolour products."
+    },
+    {
+      "role": "Application Engineer",
+      "responsibility": "Defines suitable installation contexts and prevents incompatible random scenes."
+    },
+    {
+      "role": "Prompt Engineer",
+      "responsibility": "Builds exactly 900 Unicode-character prompts and verifies character counts after all substitutions."
+    },
+    {
+      "role": "Poster & Graphic Engineer",
+      "responsibility": "Controls visual hierarchy, typography, logo, product scale, specifications and CTA placement."
+    },
+    {
+      "role": "Video & Motion Engineer",
+      "responsibility": "Plans camera movement, transitions, shot sequence and output format."
+    },
+    {
+      "role": "Presenter & Audio Engineer",
+      "responsibility": "Plans presenter framing, voiceover, lip-sync, sound mix and no-double-speech rule."
+    },
+    {
+      "role": "Synchronization Engineer",
+      "responsibility": "Checks spoken/displayed specifications and captions against the final audio timeline."
+    },
+    {
+      "role": "QA & Release Engineer",
+      "responsibility": "Runs JSON, HTML, ZIP, taxonomy, browser, Android, copy/paste and final visual acceptance tests."
+    }
+  ],
+  "engines": [
+    {
+      "name": "Product Identity & Visual Lock Engine",
+      "responsibility": "Original photo, geometry, proportions, holes, keyhole, screws, parts and exact logo integrity.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Catalogue Intelligence Engine",
+      "responsibility": "Catalogue pages, model numbers, product photos, dimensions and source traceability.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Taxonomy Governance Engine",
+      "responsibility": "Main category, subcategory, product type/variant and attribute applicability.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "SKU & Product Title Engine",
+      "responsibility": "SKU policy mapping, model normalization and listing title construction; blocks unresolved codes.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Attribute Validation Engine",
+      "responsibility": "Material, finish, body colour, size, variant and category-specific validation.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Product Image Matching Engine",
+      "responsibility": "Suggests catalogue candidates from model/file metadata; requires human visual confirmation unless a vision service is connected.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Application Scene Intelligence Engine",
+      "responsibility": "Selects compatible home, bedroom, office, hotel, factory and commercial contexts.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Material & Finish Lighting Engine",
+      "responsibility": "Chooses contrast, lighting and reflections without changing source material or finish.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Creative Randomization Engine",
+      "responsibility": "Varies scene, angle, composition, lighting, palette and typography while preserving product identity.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Poster Composition Engine",
+      "responsibility": "4:5, 9:16 and 1:1 layouts, logo placement, specification hierarchy and CTA safe zones.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Video Storyboard & Motion Engine",
+      "responsibility": "Hook-to-CTA story, shot list, camera movement, product reveals and transitions.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Presenter, Voice & Lip-Sync Engine",
+      "responsibility": "Full-body/medium/presenter-with-product/product-only shot selection and speech timing.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Specification & Caption Synchronization Engine",
+      "responsibility": "Matches spoken specs, on-screen text and karaoke captions word-for-word and time-for-time.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "B2B Caption & SEO Engine",
+      "responsibility": "Platform-specific copy, enquiry CTA and five relevant lowercase hashtags.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Quality Assurance & Release Engine",
+      "responsibility": "Source audit, taxonomy tests, prompt length, copy, browser, Android, image/video and human approval.",
+      "status": "Defined in master architecture; execution capability depends on connected tools and test environment."
+    },
+    {
+      "name": "Source Provenance Engine",
+      "function": "Source Provenance Engine; source-grounded, compatibility-filtered and approval-gated"
+    },
+    {
+      "name": "UGC Authenticity and Consent Engine",
+      "function": "UGC Authenticity and Consent Engine; source-grounded, compatibility-filtered and approval-gated"
+    },
+    {
+      "name": "B2B Audience and Campaign Engine",
+      "function": "B2B Audience and Campaign Engine; source-grounded, compatibility-filtered and approval-gated"
+    },
+    {
+      "name": "Platform Format Adaptation Engine",
+      "function": "Platform Format Adaptation Engine; source-grounded, compatibility-filtered and approval-gated"
+    },
+    {
+      "name": "Creative Diversity Engine",
+      "function": "Creative Diversity Engine; source-grounded, compatibility-filtered and approval-gated"
+    },
+    {
+      "name": "Asset Integrity and Backup Engine",
+      "function": "Asset Integrity and Backup Engine; source-grounded, compatibility-filtered and approval-gated"
+    },
+    {
+      "name": "Accessibility and Localization Engine",
+      "function": "Accessibility and Localization Engine; source-grounded, compatibility-filtered and approval-gated"
+    },
+    {
+      "name": "Campaign Analytics and Lead Attribution Engine",
+      "function": "Campaign Analytics and Lead Attribution Engine; source-grounded, compatibility-filtered and approval-gated"
+    }
+  ],
+  "taxonomy_governance": {
+    "authoritative_hierarchy": "Product → Main Category → Subcategory → Product Type / Variant → Attributes",
+    "supplied_infographic_main_categories": [
+      "Mortice Lock",
+      "Door Lock",
+      "Mortice Handle"
+    ],
+    "user_confirmed_additional_main_category": [
+      "Pull Handle"
+    ],
+    "governance_note": "Keep the original 3-category infographic intact as a reference. Pull Handle is a user-confirmed additional category, not a silent edit to the infographic.",
+    "mortice_lock_subcategories": [
+      "Mortice Baby Latch",
+      "Mortice Lever Lock",
+      "Mortice Cylindrical Lock Body",
+      "Mortice Euro Profile Cylindrical Lock"
+    ],
+    "door_lock_subcategories": [
+      "Lever Door Lock",
+      "Cylindrical Door Lock"
+    ],
+    "mortice_handle_subcategories": [
+      "Steel Mortice Handle",
+      "Zinc Mortice Handle",
+      "Stainless Steel Mortice Handle",
+      "SS 304 Mortice Handle",
+      "Aluminium Mortice Handle",
+      "Brass Mortice Handle"
+    ],
+    "pull_handle_subcategories": "Pending user/catalogue confirmation; do not invent.",
+    "sku_policy_separation": "Taxonomy category labels and SKU CC/SC codes are separate. Preserve the supplied SKU policy codes and do not infer a new code from a taxonomy label.",
+    "known_code_issue": "The supplied SKU infographic does not define a Door Lock CC code. Do not use DL as a publishable SKU code unless user approves an updated SKU policy.",
+    "mortice_baby_latch_code": "SKU policy lists MBL as a main-category code. Resolve whether it remains a standalone CC or is nested under Mortice Lock for navigation; do not silently collapse this distinction.",
+    "euro_profile": "Materials Brass, Zinc, Aluminium; variants OSK, BSK, Half Cylinder; sizes must come from the product/index record.",
+    "size_aliases": "5 inch→nominal 125 mm; 7 inch→175 mm; 8 inch→200 mm; 10 inch→250 mm. These are search aliases, not exact conversions.",
+    "pull_handle_research_suggestions": [
+      {
+        "name": "Standard / Straight Bar Pull Handle",
+        "status": "Industry-recognized type; ARME catalogue presence unconfirmed."
+      },
+      {
+        "name": "D-Type Pull Handle",
+        "status": "Industry-recognized type; ARME catalogue presence unconfirmed."
+      },
+      {
+        "name": "H-Type Pull Handle",
+        "status": "Industry-recognized type; ARME catalogue presence unconfirmed."
+      },
+      {
+        "name": "T-Type Pull Handle",
+        "status": "Industry-recognized type; ARME catalogue presence unconfirmed."
+      },
+      {
+        "name": "Offset Pull Handle",
+        "status": "Industry-recognized geometry; ARME catalogue presence unconfirmed."
+      },
+      {
+        "name": "Flush / Recessed Pull Handle",
+        "status": "Industry-recognized type; ARME catalogue presence unconfirmed."
+      },
+      {
+        "name": "Ladder Pull Handle",
+        "status": "Application/design type; ARME catalogue presence unconfirmed."
+      }
+    ],
+    "pull_handle_recommendation": "Suggested provisional classification: D-Type, H-Type, T-Type, Straight/Bar, Offset. Keep mounting (back-to-back, bolt-through, concealed) as fixing attributes, not automatically subcategories. Flush/Recessed and Ladder only if present in ARME catalogue.",
+    "pull_handle_materials": [
+      "Brass",
+      "Steel",
+      "Aluminium"
+    ],
+    "pull_handle_finish_options": [
+      "SS",
+      "Antique (Antiq)",
+      "Black Silver",
+      "Black Gold",
+      "MAB",
+      "MRG",
+      "Black",
+      "Gold",
+      "Rose Gold"
+    ],
+    "mortice_handle_finish_options": [
+      "SS",
+      "Antique (Antiq)",
+      "Black Silver",
+      "Black Gold",
+      "MAB",
+      "MRG",
+      "Black",
+      "Gold",
+      "Rose Gold"
+    ],
+    "pull_handle_material_rule": "Brass, Steel and Aluminium; apply only when confirmed for the specific catalogue product.",
+    "latest_user_confirmed_mapping": true,
+    "pull_handle_subcategory": "No subcategory; direct main category as user confirmed.",
+    "mortice_handle_subcategory_count": 6,
+    "finish_options": [
+      "SS",
+      "Antique (Antiq)",
+      "Black Silver",
+      "Black Gold",
+      "MAB",
+      "MRG",
+      "Black",
+      "Gold",
+      "Rose Gold"
+    ]
+  },
+  "audit_policy": {
+    "release_gate": "All hard-lock checks must pass; unresolved source/code conflicts remain warnings and cannot be certified as fully complete.",
+    "automated_checks": [
+      "JSON parse",
+      "HTML/JS syntax",
+      "ZIP integrity",
+      "required category presence",
+      "attribute rule checks",
+      "900-character prompt count",
+      "copy control presence"
+    ],
+    "manual_checks": [
+      "photo-to-model identity",
+      "finish/material match",
+      "actual rendered product geometry",
+      "poster readability",
+      "video voice/product synchronization"
+    ],
+    "environment_checks": [
+      "desktop browser",
+      "Android browser",
+      "clipboard permission and fallback",
+      "GitHub Pages deployment"
+    ],
+    "score_policy": "Do not claim 100/100 until automated, manual and environment checks pass."
+  },
+  "product_environment_engine": {
+    "background_rule": "Every background must be selected from the actual product type, material, mounting method, intended door/panel, and verified use. No generic/random scene may override product context.",
+    "installation_visualization": "Show the product installed when installation is part of its normal use and the mounting method, door type, hardware compatibility and orientation are verified. Otherwise show a clean product-only hero plus a clearly illustrative application scene; do not fake installation.",
+    "two_stage_visual_story": "Stage A: isolated original product hero on a product-compatible premium background. Stage B: installed-in-context view only when mounting/application facts are verified. Keep original product shape and scale consistent.",
+    "scene_compatibility_examples": {
+      "mortice_lock": "Door edge / mortice pocket / compatible door assembly; show lock body fitted only when exact orientation and dimensions are known.",
+      "mortice_handle": "Door leaf and compatible handle position; show pair/lever arrangement only when supplied product configuration confirms it.",
+      "pull_handle": "Compatible door or panel; show fixing style only when bolt-through, back-to-back, concealed or surface fixing is confirmed.",
+      "cylinder": "Compatible lock case/door thickness and cylinder orientation; do not invent key/turn configuration."
+    },
+    "background_selection_inputs": [
+      "main category",
+      "subcategory",
+      "model",
+      "material",
+      "finish",
+      "product dimensions",
+      "mounting method",
+      "door/panel material",
+      "intended application",
+      "original photo"
+    ],
+    "forbidden": "No unrelated door, incompatible mounting, incorrect scale, fictional fittings, product recolouring, or arbitrary background.",
+    "product_first_contrast_rule": {
+      "default": "Bright, light-toned product-first contrast; never default to dark/black/charcoal.",
+      "selection": "Choose backdrop by actual material, finish and luminance: warm ivory, soft white, pale stone, light oak, muted beige, soft concrete or restrained complementary bright tones.",
+      "light_product": "Use a slightly deeper but still bright neutral mid-tone for silver/light products.",
+      "dark_product": "Use a light background for dark products.",
+      "priority": "Product edges, geometry, holes, contours, finish and realistic reflections remain visually dominant; background stays quieter."
+    }
+  },
+  "installation_decision_engine": {
+    "default": "Show installed view plus product-only hero, if compatible installation is verified.",
+    "ask_if_missing": [
+      "Is this product intended to be shown installed?",
+      "Door/panel type and material",
+      "Mounting/fixing type",
+      "Single-sided or back-to-back arrangement, if applicable",
+      "Correct orientation and any matching lock/handle components"
+    ],
+    "safe_fallback": "If any critical installation detail is unknown, do not depict a definitive installed configuration. Use product-only hero and a non-committal compatible architectural setting."
+  },
+  "intake_protocol": {
+    "first_use": "Identify exact catalogue record/model from uploaded original photo, SKU/title, catalogue, or user-supplied URL. Do not claim automatic Google extraction unless browsing/tool access is available.",
+    "known_data_priority": [
+      "ARME authoritative catalogue and index",
+      "user-approved product master/SKU",
+      "user-supplied product page or manufacturer source",
+      "reputable external manufacturer documentation",
+      "user confirmation"
+    ],
+    "ask_only_missing": [
+      "model number",
+      "category/subcategory",
+      "material",
+      "finish",
+      "body colour if applicable",
+      "size/dimensions",
+      "variant",
+      "features",
+      "installation/mounting method",
+      "door/panel type",
+      "available finishes confirmation",
+      "target platform and aspect ratio"
+    ],
+    "uncertainty": "Show a clear 'Please confirm' list; do not invent. If only finish/size options are generally available but exact model availability is unknown, phrase as 'Other finishes/sizes may be available—please enquire to confirm for this model.'",
+    "source_url": "If user provides a URL, inspect that specific page and extract only product facts actually present; cite/record source URL and retrieval date in product record."
+  },
+  "video_master_standard": {
+    "style": "High-end cinematic product film, never generic slideshow or dark random background.",
+    "sequence": [
+      "Contextual hook",
+      "Curiosity detail",
+      "Original product hero",
+      "Verified product close-up",
+      "Compatible installed view (only if verified)",
+      "Material/finish and verified dimension callouts",
+      "B2B enquiry CTA"
+    ],
+    "background": "Must visually belong to the product and its application; product-compatible architecture and door/panel material only.",
+    "installation": "Prefer an installed demonstration when technically verified; otherwise product-only hero and compatible environment. Never fake the mounting.",
+    "one_script_one_voice": "One canonical approved script is the sole source for narration, captions and text callouts. No paraphrasing or repeat by other modules.",
+    "karaoke": "Generate word-level timestamps from final voice audio; exact words, punctuation, order and timing. One caption layer only.",
+    "animation": "Each 3D label, dimension line, highlight, icon and product cutaway animates exactly when the matching phrase is spoken; remove/hold after phrase. No decorative animation that implies an unverified feature.",
+    "3d_visuals": "Premium 3D title text, restrained colour-coded typography, parallax, camera orbit, macro-to-wide, material-aware reflection and depth. Exploded/transparent view only with verified geometry.",
+    "audio": "Single clean voice track; no duplicate takes, echo, repeated CTA or overlapping narration. Music and SFX below speech.",
+    "ending": "ARME logo unchanged; ENQUIRE NOW · 8958609582; optional confirmed product model only."
+  },
+  "master_prompt_contract": {
+    "product_identity": "Immutable",
+    "creative_variables": [
+      "background compatible with actual product",
+      "camera angle",
+      "lighting",
+      "composition",
+      "macro detail",
+      "typography",
+      "animation",
+      "scene transition",
+      "eligible scene selection",
+      "presenter shot type",
+      "platform-safe composition",
+      "campaign audience and objective",
+      "creative variation ID"
+    ],
+    "output_requirements": [
+      "product-only hero",
+      "compatible application/install view where verified",
+      "source-grounded title and SKU",
+      "verified specifications only",
+      "missing-information questions",
+      "enquiry CTA"
+    ],
+    "external_tools": "Gemini / YouTube Create / other platforms receive a platform-specific prompt. Exact 900-character mode is generated only when requested; verify target app counts Unicode characters identically.",
+    "no_false_claim": "Never claim browsing, file extraction, photo matching, 3D rendering, lip-sync or final QA unless performed by the connected tool and verified. UGC must be authentic and consented; analytics must come from actual platform/CRM data; do not claim automated recognition or rendering unless performed.",
+    "handle_poster_finish_line": "Available Finishes: SS · Antique · Black Silver · Black Gold · MAB · MRG · Black · Gold · Rose Gold. Confirm availability for the exact model."
+  },
+  "handle_finish_policy": {
+    "applies_to": [
+      "Mortice Handle",
+      "Pull Handle"
+    ],
+    "finish_options": [
+      "SS",
+      "Antique (Antiq)",
+      "Black Silver",
+      "Black Gold",
+      "MAB",
+      "MRG",
+      "Black",
+      "Gold",
+      "Rose Gold"
+    ],
+    "ui_control": "Multi-select checkbox dropdown; users can select one or more finishes, or select All Available Finishes.",
+    "poster_policy": "For handle posters, show the general line 'Available Finishes: SS · Antique · Black Silver · Black Gold · MAB · MRG · Black · Gold · Rose Gold' as brand-level availability. Do not imply every finish is verified for the specific model; add 'Confirm finish availability for this model' where needed.",
+    "sku_policy": "Only include the exact finish selected and verified for the particular sellable product variant in its SKU. Never use 'All' as a SKU finish code."
+  },
+  "promotion_studio": {
+    "purpose": "Create truthful, platform-appropriate B2B promotion for ARME without inventing product claims or customer evidence.",
+    "audiences": [
+      "Dealers",
+      "Distributors",
+      "Exporters",
+      "Architects",
+      "Builders",
+      "Hardware retailers",
+      "Institutional and commercial buyers"
+    ],
+    "campaign_types": [
+      "Product launch",
+      "Catalogue awareness",
+      "Dealer/distributor enquiry",
+      "Export enquiry",
+      "Architectural specification awareness",
+      "Trade-show follow-up",
+      "Seasonal brand campaign",
+      "Product education"
+    ],
+    "deliverables": [
+      "Campaign objective",
+      "Audience and market",
+      "Verified product selection",
+      "Message hierarchy",
+      "Poster/image brief",
+      "Video/storyboard brief",
+      "Platform-specific caption",
+      "CTA and enquiry route",
+      "Asset checklist",
+      "Approval status"
+    ],
+    "platform_adaptation": {
+      "formats": [
+        "4:5",
+        "1:1",
+        "9:16",
+        "16:9"
+      ],
+      "rule": "Recompose layout for each platform; do not crop away product details, logo, CTA or required safe zones."
+    },
+    "measurement": [
+      "Impressions",
+      "Reach",
+      "Video completion",
+      "Engagement",
+      "Clicks",
+      "Enquiries",
+      "Qualified leads",
+      "Dealer/distributor responses"
+    ],
+    "measurement_rule": "Use actual platform or CRM data only. Never fabricate analytics, conversions or ROI."
+  },
+  "ugc_studio": {
+    "definition": "UGC means User-Generated Content: authentic customer/user-created photos, videos, reviews or experience stories.",
+    "allowed_workflows": [
+      "Customer testimonial with permission",
+      "Real installation case study with permission",
+      "Dealer/distributor experience",
+      "Customer product-use video",
+      "Customer review repurposing with permission"
+    ],
+    "consent_required": [
+      "Documented permission to use the content",
+      "Permission scope: channels, duration and territory",
+      "Attribution preference or anonymity",
+      "Confirmation that the content is genuine and not materially edited to misrepresent the experience"
+    ],
+    "prohibited": [
+      "Do not fabricate a customer, review, installation, quote or endorsement.",
+      "Do not present ARME-produced advertising as customer-generated UGC.",
+      "Do not imply a customer endorsement without permission.",
+      "Do not alter product identity in submitted customer footage."
+    ],
+    "fallback": "If no authentic user content and consent are supplied, create a clearly labelled ARME brand advertisement or request authentic UGC; do not simulate a customer."
+  },
+  "creative_randomization_engine": {
+    "randomize_dimensions": [
+      "Compatible scene",
+      "Camera angle",
+      "Shot scale",
+      "Composition",
+      "Lighting setup",
+      "Background palette",
+      "Typography treatment",
+      "Graphic layout",
+      "Presenter shot type",
+      "Transition style",
+      "Story sequence",
+      "Macro detail selection",
+      "Music mood where licensed"
+    ],
+    "hard_constraints": [
+      "Exact original product identity",
+      "Exact logo asset",
+      "Verified product facts",
+      "Verified model-level finish and size",
+      "Application and installation compatibility",
+      "Platform safe zones",
+      "No unverified claims"
+    ],
+    "selection_logic": "Filter by compatibility first, then randomize only within the eligible set. Manual locks and explicit user selections always override randomization.",
+    "diversity_control": "Record a Creative Variation ID and recent creative attributes in the export manifest. Avoid repetitive combinations when history is available; do not promise uniqueness without history.",
+    "no_eligible_scene": "Use a product-only hero in a neutral premium studio setting rather than forcing an incompatible installation."
+  },
+  "source_provenance": {
+    "source_priority": [
+      "User-supplied ARME catalogue",
+      "Approved ARME product master/index",
+      "User-confirmed product facts",
+      "User-supplied official product page",
+      "External manufacturer source clearly labelled as external"
+    ],
+    "record_fields": [
+      "source_type",
+      "source_name",
+      "source_url_or_file",
+      "catalogue_page_if_known",
+      "retrieved_or_confirmed_date",
+      "verified_by",
+      "verification_status"
+    ],
+    "rule": "Every publishable specification must trace to a source or explicit user confirmation. Unknown values remain blank or marked Please confirm."
+  },
+  "product_identity_qa": {
+    "critical_checks": [
+      "Silhouette and geometry match",
+      "Proportions match",
+      "All visible holes/keyholes match",
+      "Screws and visible components match",
+      "Material appearance is not substituted",
+      "Colour and finish are not changed",
+      "No invented or missing components",
+      "Logo asset is exact"
+    ],
+    "critical_failure": "Reject output and regenerate/edit with the original source reference. Never compensate with a high overall score."
+  },
+  "quality_scoring": {
+    "target": 100,
+    "weights": {
+      "Original Product Identity": 20,
+      "Catalogue and Product Accuracy": 15,
+      "Visual Realism and Creative Quality": 15,
+      "Scene and Installation Compatibility": 10,
+      "Poster and Typography Quality": 10,
+      "Video Voice and Caption Sync": 10,
+      "SKU SEO and Promotion Accuracy": 10,
+      "Mobile Browser and Export Testing": 10
+    },
+    "release_gate": "Any critical product identity, false claim, consent, compatibility or data integrity failure blocks release regardless of total score.",
+    "certification_rule": "Do not display 100/100 as achieved until all applicable tests are evidenced and signed off."
+  },
+  "technical_boundaries": {
+    "local_preview": "Browser photo upload previews files locally; this does not itself upload them to an AI service or perform guaranteed product recognition.",
+    "generation": "Actual image/video rendering requires a connected generation tool or external production application.",
+    "lip_sync": "Lip-sync and word-level caption timing require final audio/video processing and review in compatible media tools.",
+    "analytics": "Campaign metrics require actual platform or CRM integration/data.",
+    "offline": "When offline, index can manage inputs, prompts and local exports but cannot claim cloud generation or live analytics."
+  },
+  "ui_contract": {
+    "main_category_options": [
+      "Mortice Lock",
+      "Door Lock",
+      "Mortice Handle",
+      "Pull Handle"
+    ],
+    "category_selection_flow": "Main Category -> Subcategory -> Product Type/Variant -> Category-eligible attributes -> exact catalogue record",
+    "manual_mode": "Never overwrite user-entered fields; catalogue selection only fills blank fields unless user explicitly confirms replacement.",
+    "auto_mode": "Suggest only records matching selected category/subcategory and verified attributes; show source and missing fields.",
+    "random_mode": "Randomize only among records and creative options that pass category, material, finish, size and application compatibility checks.",
+    "unknown_values": "Show Not verified / Manual entry; never fabricate or silently default.",
+    "size_control": "Populate selectable sizes only from verified catalogue records for the selected product/subcategory; retain manual entry for non-standard documented sizes.",
+    "subcategory_mapping": "Only populate a selected product subcategory when the product record explicitly supports it. Do not infer a subcategory from broad source_category labels or material alone."
+  },
+  "source_reconciliation_notes": [
+    "UI correction: four main-category dropdown options are explicit. Source catalogue category labels are mapped to one of the four only when wording supports that mapping. Source material wording is preserved; Stainless Steel Pull Handle catalogue records are flagged for approval because current Pull Handle material policy lists Brass, Steel and Aluminium.",
+    "User confirmed Door Lock has exactly two subcategories: Lever Door Lock and Cylindrical Door Lock; materials Brass and Mild Steel; all nine finishes selectable by checkbox. User confirmed Mortice Handle subcategories: Steel, Zinc, Stainless Steel, Aluminium, Brass Mortice Handle; materials Steel, Zinc, Stainless Steel, Aluminium, Brass; inch sizes 5, 7, 8, 10. User confirmed Pull Handle materials Brass, Steel, Aluminium; sizes 10, 18, 24, 36 inches; all nine finishes selectable. Poster marketing title must be separate from SKU-based product title."
+  ],
+  "title_policy": {
+    "sku_based_product_title": "Generate a separate structured catalogue/product title from the verified SKU attributes: ARME + material + subcategory/product type + model + exact finish + applicable size. Do not put marketing phrases into this title.",
+    "poster_marketing_title": "Separate editable promotional headline. It must not be forced to equal the SKU title and should be short, benefit-led only when supported, and free of unverified claims.",
+    "sku_dependency": "Title fields must be populated only from verified SKU/product attributes. If a SKU segment is unresolved, show the confirmed descriptive fields and mark missing data rather than inventing a code."
+  },
+  "architecture": {
+    "master_name": "ARME INFINITE — LOCKED ULTIMATE MASTER",
+    "engines": [
+      "Product Identity Lock",
+      "Catalogue Intelligence",
+      "Taxonomy Governance",
+      "SKU & Title Generation",
+      "Attribute Validation",
+      "Original Asset & Complete-Set Matching",
+      "Application & Installation Intelligence",
+      "Material & Lighting Intelligence",
+      "Creative Randomizer",
+      "Poster Composition",
+      "Video Storyboard & Motion",
+      "Presenter & Voice Direction",
+      "Transcript / Caption Synchronization",
+      "B2B Caption & SEO",
+      "Quality Assurance & Release Engineering"
+    ],
+    "engine_count": 15,
+    "architecture_layers": [
+      "Data & Product Identity",
+      "Governance & Validation",
+      "Creative Orchestration",
+      "Media Production Direction",
+      "Quality & Release"
+    ],
+    "module_count": 45,
+    "module_note": "45 logical modules grouped under 15 engines; modules are workflow capabilities, not separate connected AI providers.",
+    "specialist_domains": [
+      "Product Data",
+      "Catalogue & Taxonomy",
+      "SKU & Marketplace Content",
+      "Original Asset Integrity",
+      "Application & Installation",
+      "Material & Finish",
+      "Prompt Engineering",
+      "Poster & Graphic Direction",
+      "Video & Motion Direction",
+      "Presenter & Audio",
+      "Caption & Transcript Sync",
+      "QA & Release"
+    ],
+    "quality_policy": "Target highest quality; never claim a guaranteed 100/100. Separate code checks from real render/device QA."
+  },
+  "product_identity_schema": {
+    "required_core": [
+      "brand",
+      "main_category",
+      "subcategory",
+      "product_type",
+      "model",
+      "material",
+      "selected_size_for_listing"
+    ],
+    "conditional_or_optional": [
+      "finish",
+      "body_colour_if_verified",
+      "variant",
+      "available_sizes_for_model",
+      "dimensions",
+      "features",
+      "application",
+      "installation_location",
+      "mounting_method_if_verified",
+      "included_components",
+      "component_photos",
+      "cy_ky_optional_compatibility"
+    ],
+    "listing_outputs": [
+      "master_sku_with_unresolved_code_warnings",
+      "standard_product_title",
+      "amazon_title",
+      "five_factual_bullets",
+      "detailed_description"
+    ],
+    "media_outputs": [
+      "unrestricted_image_prompt",
+      "exact_900_character_video_prompt",
+      "social_caption_and_five_hashtags"
+    ],
+    "identity_guard": "Do not truncate, infer, or invent product facts. If the 900-character prompt cannot safely contain the identity, return a clear error and request shorter optional fields."
+  },
+  "complete_set_policy": {
+    "section": "Complete Product Set / Included Components",
+    "not_reference_image": true,
+    "optional": true,
+    "each_component_fields": [
+      "component_name",
+      "included_for_this_model_confirmed",
+      "original_component_photo"
+    ],
+    "default_example_components": [
+      "CY",
+      "Key",
+      "Screws",
+      "Cylinder Lock Body"
+    ],
+    "rule": "Only selected, confirmed components with supplied photos may be represented as included. Do not invent extras."
+  },
+  "video_direction": {
+    "languages": [
+      "English",
+      "Hindi",
+      "Hinglish",
+      "Random among supported choices"
+    ],
+    "layouts": [
+      "Product only",
+      "Full screen presenter",
+      "Half screen split",
+      "Picture in Picture",
+      "Presenter beside product",
+      "Random premium layout"
+    ],
+    "randomization": "Randomize language/layout/story only when Auto is selected; preserve product identity and supplied component set.",
+    "karaoke": "Word-by-word captions must be aligned to final audio transcript/timestamps during editing; prompt text alone cannot guarantee timing."
+  },
+  "arme_infinite_architecture": {
+    "name": "ARME AI CREATOR STUDIO — SUPREMO INFINITE",
+    "governance": "ARME INFINITE — LOCKED ULTIMATE MASTER",
+    "core_rule": "CHANGE THE CREATIVE, NEVER CHANGE THE PRODUCT.",
+    "logical_engines": [
+      "Product Identity Lock",
+      "Catalogue Intelligence",
+      "Taxonomy Governance",
+      "SKU & Title Engine",
+      "Attribute Validation",
+      "Original Image Matching",
+      "Application Intelligence",
+      "Material & Lighting Intelligence",
+      "Creative Randomizer",
+      "Poster Composition",
+      "Video Storyboard",
+      "Presenter & Voice Direction",
+      "Specification & Caption Sync",
+      "B2B Caption & SEO",
+      "Quality Assurance"
+    ],
+    "logical_module_count": 45,
+    "module_count_status": "architecture proposal; modules are logical workflow components, not 45 separate external AI integrations",
+    "specialist_domains": 12,
+    "layers": 5,
+    "rendering_status": "Prompt and listing brief generation only; external image/video rendering and true audio word-timestamp sync require connected generation/editor tools."
+  },
+  "prompt_system": {
+    "global_image_master": "Unlimited-length universal creative governance prompt.",
+    "global_video_master": "Exactly 900 Unicode code points; universal video governance command.",
+    "product_specific_image_prompt": "Unlimited-length prompt generated from the current verified Product Identity and selected creative direction.",
+    "product_specific_video_prompt": "Exactly 900 Unicode code points when the required identity fits; validation error rather than silent identity truncation.",
+    "caption_sync": "Prompt specifies synchronization to final recorded audio timestamps. Actual word timestamps must come from the final audio/editor; the static workspace does not fabricate them.",
+    "copy_controls": "Clipboard API, execCommand compatibility fallback, and visible manual-selection fallback."
+  }
+}
