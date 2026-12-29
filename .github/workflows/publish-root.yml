@@ -1,0 +1,65 @@
+
+name: ARME INFINITE - Publish Website to Root
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Verify Website Files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [ ! -f "ARME_STUDIO/index.html" ]; then
+            echo "::error::ARME_STUDIO/index.html not found"
+            exit 1
+          fi
+
+          echo "Website index file found."
+
+      - name: Copy Website Files to Root
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          cp -a ARME_STUDIO/. .
+
+          test -f index.html
+
+          echo "Website files copied to repository root."
+
+      - name: Commit Website Files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Publish ARME INFINITE website to root"
+            git push origin HEAD:main
+          fi
+
+      - name: Verify Root Website
+        shell: bash
+        run: |
+          test -f index.html
+          echo "ARME INFINITE root index.html verified."
