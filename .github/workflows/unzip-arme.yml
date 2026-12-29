@@ -1,0 +1,249 @@
+
+name: ARME INFINITE - Complete ZIP Extract and Deploy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arme-infinite-extract
+  cancel-in-progress: false
+
+jobs:
+  extract-and-commit:
+    name: Extract and Verify ARME Studio
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      # STEP 1: Download repository files
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      # STEP 2: Install required utilities
+      - name: Prepare Environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y unzip zip
+
+      # STEP 3: Locate the uploaded ZIP
+      - name: Find ARME ZIP File
+        id: findzip
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          ZIP_FILE=""
+
+          while IFS= read -r file; do
+            ZIP_FILE="$file"
+            break
+          done < <(
+            find . \
+              -maxdepth 1 \
+              -type f \
+              -iname "*.zip" \
+              ! -name "ARME_EXTRACTED_BACKUP.zip" \
+              | sort
+          )
+
+          if [ -z "$ZIP_FILE" ]; then
+            echo "::error::No ARME ZIP file found in repository root."
+            exit 1
+          fi
+
+          echo "Found ZIP: $ZIP_FILE"
+          echo "zip_file=$ZIP_FILE" >> "$GITHUB_OUTPUT"
+
+      # STEP 4: Validate ZIP integrity
+      - name: Validate ZIP Archive
+        shell: bash
+        env:
+          ZIP_FILE: ${{ steps.findzip.outputs.zip_file }}
+        run: |
+          set -euo pipefail
+
+          echo "Testing ZIP archive..."
+
+          unzip -t "$ZIP_FILE"
+
+          echo "ZIP integrity validation passed."
+
+      # STEP 5: Check archive for unsafe paths
+      - name: Check ZIP Paths
+        shell: bash
+        env:
+          ZIP_FILE: ${{ steps.findzip.outputs.zip_file }}
+        run: |
+          set -euo pipefail
+
+          python3 - "$ZIP_FILE" <<'PY'
+          import sys
+          import zipfile
+          from pathlib import PurePosixPath
+
+          archive = sys.argv[1]
+
+          with zipfile.ZipFile(archive) as z:
+              for item in z.infolist():
+                  name = item.filename.replace("\\", "/")
+                  path = PurePosixPath(name)
+
+                  if path.is_absolute() or ".." in path.parts:
+                      raise SystemExit(
+                          f"Unsafe ZIP entry detected: {name}"
+                      )
+
+          print("ZIP path validation passed.")
+          PY
+
+      # STEP 6: Extract all files
+      - name: Extract ARME Studio
+        shell: bash
+        env:
+          ZIP_FILE: ${{ steps.findzip.outputs.zip_file }}
+        run: |
+          set -euo pipefail
+
+          mkdir -p ARME_STUDIO
+
+          unzip -o "$ZIP_FILE" -d ARME_STUDIO
+
+          echo "ARME Studio extraction completed."
+
+      # STEP 7: Verify important files
+      - name: Verify Extracted Files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          echo "Checking extracted files..."
+
+          if [ ! -d "ARME_STUDIO" ]; then
+            echo "::error::ARME_STUDIO folder missing."
+            exit 1
+          fi
+
+          FILE_COUNT=$(find ARME_STUDIO -type f | wc -l)
+
+          if [ "$FILE_COUNT" -eq 0 ]; then
+            echo "::error::No files extracted."
+            exit 1
+          fi
+
+          echo "Extracted file count: $FILE_COUNT"
+
+          find ARME_STUDIO -maxdepth 3 -type f | sort
+
+          if [ ! -f "ARME_STUDIO/index.html" ]; then
+            if ! find ARME_STUDIO -type f -name index.html | grep -q .; then
+              echo "::warning::index.html is nested inside the ZIP."
+            fi
+          fi
+
+          echo "File verification completed."
+
+      # STEP 8: Validate JSON files
+      - name: Validate JSON Files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          find ARME_STUDIO -type f -name "*.json" -print0 |
+          while IFS= read -r -d '' file; do
+            echo "Checking: $file"
+            python3 -m json.tool "$file" > /dev/null
+          done
+
+          echo "JSON validation completed."
+
+      # STEP 9: Validate JavaScript syntax
+      - name: Validate JavaScript
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if ! command -v node >/dev/null 2>&1; then
+            echo "Node.js not found. Installing Node.js..."
+            sudo apt-get install -y nodejs
+          fi
+
+          find ARME_STUDIO -type f -name "*.js" -print0 |
+          while IFS= read -r -d '' file; do
+            echo "Checking JavaScript: $file"
+            node --check "$file"
+          done
+
+          echo "JavaScript syntax validation completed."
+
+      # STEP 10: Create extraction report
+      - name: Generate Extraction Report
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          FILE_COUNT=$(find ARME_STUDIO -type f | wc -l)
+          TOTAL_SIZE=$(du -sh ARME_STUDIO | cut -f1)
+
+          cat > ARME_STUDIO/EXTRACTION_REPORT.txt <<EOF
+          ARME INFINITE STUDIO
+          EXTRACTION REPORT
+
+          Status: Extraction completed
+          Files: $FILE_COUNT
+          Total size: $TOTAL_SIZE
+
+          ZIP integrity: PASS
+          JSON validation: PASS
+          JavaScript syntax: PASS
+
+          Note:
+          External image generation,
+          video rendering,
+          presenter lip-sync,
+          and physical mobile/desktop testing
+          require separate validation.
+          EOF
+
+          cat ARME_STUDIO/EXTRACTION_REPORT.txt
+
+      # STEP 11: Commit extracted files
+      - name: Commit ARME Studio
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add ARME_STUDIO
+
+          if git diff --cached --quiet; then
+            echo "No new changes to commit."
+          else
+            git commit -m "Deploy ARME INFINITE Studio files"
+            git push origin HEAD:main
+          fi
+
+      # STEP 12: Final workflow summary
+      - name: Final Summary
+        shell: bash
+        run: |
+          {
+            echo "## ARME INFINITE Extraction Result"
+            echo ""
+            echo "- ZIP extraction: SUCCESS"
+            echo "- JSON validation: SUCCESS"
+            echo "- JavaScript syntax: SUCCESS"
+            echo "- Extracted folder: ARME_STUDIO"
+            echo ""
+            echo "Review the repository files before deployment."
+          } >> "$GITHUB_STEP_SUMMARY"
