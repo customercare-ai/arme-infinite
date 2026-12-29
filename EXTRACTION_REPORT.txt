@@ -1,0 +1,17 @@
+ARME INFINITE STUDIO
+EXTRACTION REPORT
+
+Status: Extraction completed
+Files: 12
+Total size: 15M
+
+ZIP integrity: PASS
+JSON validation: PASS
+JavaScript syntax: PASS
+
+Note:
+External image generation,
+video rendering,
+presenter lip-sync,
+and physical mobile/desktop testing
+require separate validation.

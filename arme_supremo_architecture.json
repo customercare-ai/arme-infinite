@@ -1,0 +1,302 @@
+{
+  "name": "ARME AI CREATOR STUDIO — SUPREMO INFINITE",
+  "governance_master": "ARME INFINITE — LOCKED ULTIMATE MASTER",
+  "core_rule": "CHANGE THE CREATIVE, NEVER CHANGE THE PRODUCT.",
+  "engines": [
+    {
+      "id": 1,
+      "name": "Product Identity Lock",
+      "modules": [
+        {
+          "id": "E01-M01",
+          "name": "Original photo and logo integrity"
+        },
+        {
+          "id": "E01-M02",
+          "name": "Geometry and component lock"
+        },
+        {
+          "id": "E01-M03",
+          "name": "Identity field validation"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Catalogue Intelligence",
+      "modules": [
+        {
+          "id": "E02-M01",
+          "name": "Source catalogue lookup"
+        },
+        {
+          "id": "E02-M02",
+          "name": "Verified field extraction"
+        },
+        {
+          "id": "E02-M03",
+          "name": "Unknown field suppression"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Taxonomy Governance",
+      "modules": [
+        {
+          "id": "E03-M01",
+          "name": "Main category routing"
+        },
+        {
+          "id": "E03-M02",
+          "name": "Subcategory and variant mapping"
+        },
+        {
+          "id": "E03-M03",
+          "name": "Attribute dependency rules"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "SKU & Title Engine",
+      "modules": [
+        {
+          "id": "E04-M01",
+          "name": "SKU construction and unresolved-code flags"
+        },
+        {
+          "id": "E04-M02",
+          "name": "Standard product title"
+        },
+        {
+          "id": "E04-M03",
+          "name": "Amazon title"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Attribute Validation",
+      "modules": [
+        {
+          "id": "E05-M01",
+          "name": "Material and finish validation"
+        },
+        {
+          "id": "E05-M02",
+          "name": "Size and unit validation"
+        },
+        {
+          "id": "E05-M03",
+          "name": "Model-level availability confirmation"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Original Image Matching",
+      "modules": [
+        {
+          "id": "E06-M01",
+          "name": "Original product photo binding"
+        },
+        {
+          "id": "E06-M02",
+          "name": "Component photo matching"
+        },
+        {
+          "id": "E06-M03",
+          "name": "Logo asset integrity"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Application Intelligence",
+      "modules": [
+        {
+          "id": "E07-M01",
+          "name": "Compatible application mapping"
+        },
+        {
+          "id": "E07-M02",
+          "name": "Installation evidence gate"
+        },
+        {
+          "id": "E07-M03",
+          "name": "Scene suitability selection"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Material & Lighting Intelligence",
+      "modules": [
+        {
+          "id": "E08-M01",
+          "name": "Material-aware lighting"
+        },
+        {
+          "id": "E08-M02",
+          "name": "Metal reflection control"
+        },
+        {
+          "id": "E08-M03",
+          "name": "Colour and finish preservation"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Creative Randomizer",
+      "modules": [
+        {
+          "id": "E09-M01",
+          "name": "Bright scene randomization"
+        },
+        {
+          "id": "E09-M02",
+          "name": "Camera and composition randomization"
+        },
+        {
+          "id": "E09-M03",
+          "name": "Lighting and storytelling randomization"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Poster Composition",
+      "modules": [
+        {
+          "id": "E10-M01",
+          "name": "Hero product composition"
+        },
+        {
+          "id": "E10-M02",
+          "name": "Typography and specification hierarchy"
+        },
+        {
+          "id": "E10-M03",
+          "name": "B2B CTA and safe-zone layout"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Video Storyboard",
+      "modules": [
+        {
+          "id": "E11-M01",
+          "name": "Hook-to-CTA storyboard"
+        },
+        {
+          "id": "E11-M02",
+          "name": "Macro and application cutaways"
+        },
+        {
+          "id": "E11-M03",
+          "name": "Presenter / split / PIP layout"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Presenter & Voice Direction",
+      "modules": [
+        {
+          "id": "E12-M01",
+          "name": "Presenter framing"
+        },
+        {
+          "id": "E12-M02",
+          "name": "Language and narration selection"
+        },
+        {
+          "id": "E12-M03",
+          "name": "Single clean voice direction"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Specification & Caption Sync",
+      "modules": [
+        {
+          "id": "E13-M01",
+          "name": "Verified specification script"
+        },
+        {
+          "id": "E13-M02",
+          "name": "Final-audio word timestamp alignment"
+        },
+        {
+          "id": "E13-M03",
+          "name": "Caption and visual callout QA"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "B2B Caption & SEO",
+      "modules": [
+        {
+          "id": "E14-M01",
+          "name": "Platform caption generation"
+        },
+        {
+          "id": "E14-M02",
+          "name": "Five relevant hashtags"
+        },
+        {
+          "id": "E14-M03",
+          "name": "B2B enquiry messaging"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Quality Assurance",
+      "modules": [
+        {
+          "id": "E15-M01",
+          "name": "Prompt and character validation"
+        },
+        {
+          "id": "E15-M02",
+          "name": "Asset and claim QA"
+        },
+        {
+          "id": "E15-M03",
+          "name": "Release checklist and audit report"
+        }
+      ]
+    }
+  ],
+  "engine_count": 15,
+  "logical_module_count": 45,
+  "architecture_layers": [
+    "Product Identity & Catalogue",
+    "Taxonomy, SKU & Attributes",
+    "Creative Intelligence & Randomization",
+    "Image / Poster / Video Brief Composition",
+    "Validation, QA & Export"
+  ],
+  "specialist_domains": [
+    "Product data",
+    "Catalogue operations",
+    "Taxonomy",
+    "SKU governance",
+    "Materials",
+    "Photography",
+    "Architecture & interiors",
+    "Graphic design",
+    "Typography",
+    "Video storytelling",
+    "Voice & captions",
+    "B2B marketing & QA"
+  ],
+  "integration_truth": "These are logical workflow engines and modules in the studio architecture. They are not claims of 15 separate external AI providers or fully integrated video-rendering engines.",
+  "rendering_truth": "The workspace generates structured briefs and copy. Actual image/video rendering, lip-sync, frame generation and word-level audio timestamp extraction require external generation/editor capabilities."
+}

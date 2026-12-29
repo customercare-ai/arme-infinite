@@ -1,0 +1,94 @@
+{
+  "unit_conversion": {
+    "mode": "ARME nominal catalogue size conversion",
+    "inch_to_mm_factor": 25,
+    "mm_to_inch_factor": "1/25",
+    "examples": {
+      "5 in": "125 mm",
+      "7 in": "175 mm",
+      "8 in": "200 mm",
+      "10 in": "250 mm",
+      "18 in": "450 mm",
+      "24 in": "600 mm",
+      "36 in": "900 mm"
+    },
+    "note": "This is the user-requested nominal catalogue convention, not the international physical inch conversion of 25.4 mm."
+  },
+  "size_dropdown_rules": {
+    "Mortice Lock": {
+      "Mortice Lever Lock": [
+        "65 mm",
+        "70 mm"
+      ],
+      "Mortice Baby Latch": [
+        "65 mm",
+        "70 mm"
+      ],
+      "Mortice Cylindrical Lock Body": [
+        "60 × 85 mm",
+        "50 × 85 mm",
+        "45 × 85 mm",
+        "70 mm"
+      ],
+      "Mortice Euro Profile Cylindrical": {
+        "OSK": [
+          "60 mm",
+          "70 mm",
+          "100 mm",
+          "120 mm",
+          "3 (unit pending)",
+          "4 (unit pending)",
+          "5 (unit pending)"
+        ],
+        "BSK": [
+          "60 mm",
+          "70 mm",
+          "100 mm",
+          "120 mm",
+          "3 (unit pending)",
+          "4 (unit pending)",
+          "5 (unit pending)"
+        ],
+        "Half Cylinder": [
+          "45 mm",
+          "55 mm",
+          "75 mm",
+          "85 mm"
+        ]
+      }
+    },
+    "Mortice Handle": [
+      "40 × 125 mm",
+      "40 × 175 mm",
+      "48 × 125 mm",
+      "48 × 200 mm",
+      "48 × 250 mm",
+      "40 × 200 mm",
+      "125 mm",
+      "200 mm",
+      "250 mm"
+    ],
+    "Pull Handle": [
+      "10 in",
+      "18 in",
+      "24 in",
+      "36 in"
+    ]
+  },
+  "ui_behavior": {
+    "auto_populate_by_category_subcategory_variant": true,
+    "allow_custom_exact_size": true,
+    "available_sizes_separate_from_selected_sku_size": true,
+    "all_sizes_available_is_poster_wording_only": true,
+    "unit_selector": [
+      "mm",
+      "in"
+    ],
+    "show_converted_equivalent_when_unambiguous": true,
+    "manual_size_entry": true,
+    "live_conversion_while_typing": true,
+    "show_equivalent_unit": true,
+    "conversion_factor_visible": true,
+    "all_size_and_finish_selection_controls": true
+  }
+}
